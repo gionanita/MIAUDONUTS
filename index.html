@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miau Donuts</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="./imagens/logo.png">
+</head>
+<body>
+    <header> 
+        <section> <!--Tela Inicial-->
+        <img src="/imagens/logo.png" alt="Logo Marca Miau Donuts">
+        <nav>
+            <button>
+                <a href="#SobreNos">Sobre Nós</a>
+            </button>
+            <button>
+                <a href="#Cardapio">Cardápio</a>
+            </button>
+            <button>
+                <a href="#Informacoes">Informações</a>
+            </button>
+        </nav>
+        </section>
+    </header> 
+    <main>
+        <section id="SobreNos">
+    <div class="sobre-nos-container">
+        <img class="donut-desktop-only" src="./imagens/sobrenosdonut" alt="Três unidades de donuts com cobertura rosa">
+        <div class="conteudo-sobre-nos">
+            <h1>Sobre Nós</h1>
+            <p>Somos a Miau Donuts, uma loja de donuts artesanais e confeitaria nascida da paixão por sabores únicos e, claro, por gatos! Combinamos receitas clássicas com uma pitada de criatividade e um carinho especial em cada detalhe, garantindo que cada mordida seja uma experiência inesquecível.</p>
+            <div class="social-media">
+                <a href="https://www.instagram.com/_miaudonuts/" target="_blank">
+                    <img src="./imagens/instagram.png" alt="Instagram Miau Donuts">
+                </a>
+                <a href="https://wa.me/c/5511915164550" target="_blank">
+                    <img src="./imagens/whatsapp.png" alt="Whatsapp Miau Donuts">
+                </a>
+                <a href="https://www.ifood.com.br/delivery/sao-paulo-sp/miau-donuts-jardim-peri/e7ec7d4f-a1a5-47a2-aced-74ecbf5c0d24?UTM_Medium=share" target="_blank">
+                    <img src="./imagens/ifood.png" alt="Ifood Miau Donuts">
+                </a>
+                <a href="https://www.ifood.com.br/delivery/sao-paulo-sp/miau-donuts-jardim-peri/e7ec7d4f-a1a5-47a2-aced-74ecbf5c0d24?UTM_Medium=share" target="_blank">
+                    <img src="./imagens/99food.png" alt="99Food Miau Donuts">
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+<section> <div id="Cardapio" class="main">
+        <h1>Cardápio</h1>
+        
+        <div class="cardapio-conteudo"> 
+            
+            <div class="cardapio-texto-botao"> 
+                <p>Acesse nosso cardápio digital e</p>
+                <p>confira as delícias disponíveis!</p>
+                <a href="https://wa.me/c/5511915164550" target="_blank">
+                    <button>
+                    Confira Já
+                </button>
+                </a>
+            </div>
+            
+            <div>
+                <img class="comments" src="/imagens/comentarioss.png" alt="Feedback de clientes"> 
+            </div> 
+        </div>
+    </div>
+</section>
+        <section id="Informacoes">
+    <h1>Informações</h1>
+    <div class="informacoes-container">
+        <a class="info-card" id="abrir-modal-adquirir" href="#Informacoes">
+            <img src="./imagens/adquirirbotao.png" alt="Como Adquirir os Produtos?">
+            <p>Como Adquirir</p>
+        </a>
+            <dialog id="modal-adquirir">
+                <h3>Retire seu pedido:</h3>
+                <p>Rua Teresa Penoy, Jardim Peri - São Paulo.</p>
+                <h3>Zona Norte:</h3>
+                <p>Entregamos em seu endereço ou estações de metrô da Zona Norte! Consulte a taxa de entrega.</p>
+                <h3>Delivery:</h3>
+                <p>Peça pelo IFood ou 99 Food!</p>
+                <div class="horario">
+                    <h3>Horário de Funcionamento:</h3>
+                    <p>Terça-Feira a Domingo: 16:00 às 22:00</p>
+                </div>
+                <button id="fechar-modal">
+                    Fechar
+                </button>
+            </dialog>
+        <a class="info-card" id="abrirmodal-pagamento" href="#Informacoes">
+            <img src="./imagens/pagarbotao.png" alt="Pagamentos Aceitos">
+            <p>Pagamentos</p>
+        </a>
+            <dialog id="modal-pagamento">
+                <h3>Escolha sua forma de pagamento preferida!</h3>
+                <p>Aqui na Miau Donuts, você pode pagar com:</p>
+                <ul>
+                    <li>Dinheiro</li>
+                    <li>PIX</li>
+                    <li>Cartão débito ou crédito
+                    </li>
+                </ul>
+                <button id="fechar-modalpagamento">
+                    Fechar
+                </button>
+            </dialog>
+    </div>
+</section>
+    </main>
+    <footer>
+        <h5>
+            Miau Donuts | Donuts Artesanais e Confeitaria
+        </h5>
+        <p>
+            Jardim Peri - Zona Norte, São Paulo - SP
+        </p>
+        <p>
+            Terça-Feira a Domingo: 16:00 às 22:00
+        </p>
+        <p>
+            &copy Todos os Direitos Reservados.
+        </p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
